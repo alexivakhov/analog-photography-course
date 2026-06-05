@@ -1,0 +1,60 @@
+<svg viewBox="0 0 800 360" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <filter id="lith">
+    <feTurbulence type="fractalNoise" baseFrequency="0.15" numOctaves="4" seed="3"/>
+    <feColorMatrix type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 18 -8"/>
+    <feBlend in="SourceGraphic" mode="multiply"/>
+  </filter>
+</defs>
+<rect width="800" height="360" fill="#0a0a0a"/>
+<text x="400" y="28" text-anchor="middle" font-family="Georgia,serif" font-size="17" fill="#c8a850" letter-spacing="2">ЛІТ-ПРОЦЕС — РАДИКАЛЬНА ЗЕРНИСТІСТЬ</text>
+
+<!-- Normal print comparison -->
+<g transform="translate(40,50)">
+  <text x="160" y="0" text-anchor="middle" font-family="Georgia,serif" font-size="13" fill="#888">Звичайний відбиток</text>
+  <rect x="0" y="15" width="320" height="230" rx="4" fill="#e8e4d8"/>
+  <rect x="10" y="25" width="300" height="210" rx="2" fill="url(#normalprint)"/>
+  <defs>
+    <linearGradient id="normalprint" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ccc"/>
+      <stop offset="40%" stop-color="#777"/>
+      <stop offset="100%" stop-color="#111"/>
+    </linearGradient>
+  </defs>
+  <text x="160" y="258" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#666">Рівномірний тон, чіткі тіні</text>
+</g>
+
+<!-- vs -->
+<text x="400" y="175" text-anchor="middle" font-family="Georgia,serif" font-size="20" fill="#555">vs</text>
+
+<!-- Lith print -->
+<g transform="translate(440,50)">
+  <text x="160" y="0" text-anchor="middle" font-family="Georgia,serif" font-size="13" fill="#c8a850">Літ-відбиток</text>
+  <rect x="0" y="15" width="320" height="230" rx="4" fill="#d4b88a"/>
+  <rect x="10" y="25" width="300" height="210" rx="2" fill="url(#lithprint)"/>
+  <defs>
+    <linearGradient id="lithprint" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e8d8b0"/>
+      <stop offset="35%" stop-color="#c8a860"/>
+      <stop offset="70%" stop-color="#3a1a00"/>
+      <stop offset="100%" stop-color="#050200"/>
+    </linearGradient>
+  </defs>
+  <!-- Grain texture overlay -->
+  <rect x="10" y="25" width="300" height="210" rx="2" fill="url(#lithgrain)" opacity="0.6"/>
+  <defs>
+    <pattern id="lithgrain" width="6" height="6" patternUnits="userSpaceOnUse">
+      <rect width="6" height="6" fill="none"/>
+      <circle cx="1.5" cy="1.5" r="1.2" fill="#1a0a00" opacity="0.7"/>
+      <circle cx="4.5" cy="4" r="1.5" fill="#000" opacity="0.8"/>
+      <circle cx="3" cy="2" r="0.8" fill="#fff" opacity="0.1"/>
+    </pattern>
+  </defs>
+  <text x="160" y="258" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#c8a850">Тепле зерно, жива пластика</text>
+</g>
+
+<!-- Process note -->
+<rect x="40" y="305" width="720" height="45" rx="6" fill="#111" stroke="#2a1a00" stroke-width="1"/>
+<text x="400" y="324" text-anchor="middle" font-family="Georgia,serif" font-size="12" fill="#c8a850">Виснажений літ-проявник · 5–20+ хвилин · кожен відбиток унікальний</text>
+<text x="400" y="340" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#666">Fotospeed LD-20 · Moersch Easy Lith · Ilford Multigrade paper</text>
+</svg>

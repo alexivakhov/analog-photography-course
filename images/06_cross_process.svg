@@ -1,0 +1,78 @@
+<svg viewBox="0 0 800 360" xmlns="http://www.w3.org/2000/svg">
+<rect width="800" height="360" fill="#0a0a0a"/>
+<text x="400" y="28" text-anchor="middle" font-family="Georgia,serif" font-size="17" fill="#c8a850" letter-spacing="2">КРОС, ПУШ, ПУЛ — ЕСТЕТИКА ВІДХИЛЕННЯ</text>
+
+<!-- Normal -->
+<g transform="translate(30,55)">
+  <text x="110" y="0" text-anchor="middle" font-family="Georgia,serif" font-size="13" fill="#888">Норма (ISO 400)</text>
+  <rect x="0" y="15" width="220" height="140" rx="4" fill="#2a2a2a"/>
+  <rect x="8" y="23" width="204" height="124" rx="2" fill="url(#normal)"/>
+  <defs>
+    <linearGradient id="normal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4a5a6a"/>
+      <stop offset="50%" stop-color="#6a7a6a"/>
+      <stop offset="100%" stop-color="#2a2a2a"/>
+    </linearGradient>
+  </defs>
+  <text x="110" y="175" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#666">Стандартна проявка</text>
+  <text x="110" y="190" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#555">Збалансований тон</text>
+</g>
+
+<!-- Push -->
+<g transform="translate(290,55)">
+  <text x="110" y="0" text-anchor="middle" font-family="Georgia,serif" font-size="13" fill="#c8a850">Пуш +2 (ISO 1600)</text>
+  <rect x="0" y="15" width="220" height="140" rx="4" fill="#2a2a2a"/>
+  <rect x="8" y="23" width="204" height="124" rx="2" fill="url(#push)"/>
+  <defs>
+    <linearGradient id="push" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#888870"/>
+      <stop offset="40%" stop-color="#2a2a1a"/>
+      <stop offset="100%" stop-color="#050505"/>
+    </linearGradient>
+  </defs>
+  <!-- Grain effect -->
+  <rect x="8" y="23" width="204" height="124" rx="2" fill="url(#grain)" opacity="0.4"/>
+  <defs>
+    <pattern id="grain" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="4" fill="none"/>
+      <circle cx="1" cy="1" r="0.8" fill="#000" opacity="0.5"/>
+      <circle cx="3" cy="3" r="0.8" fill="#fff" opacity="0.2"/>
+    </pattern>
+  </defs>
+  <text x="110" y="175" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#c8a850">Збільшений час проявки</text>
+  <text x="110" y="190" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#888">Грубе зерно, глибокі тіні</text>
+</g>
+
+<!-- Cross process -->
+<g transform="translate(550,55)">
+  <text x="110" y="0" text-anchor="middle" font-family="Georgia,serif" font-size="13" fill="#aa4aaa">Крос-процес (E6→C41)</text>
+  <rect x="0" y="15" width="220" height="140" rx="4" fill="#2a2a2a"/>
+  <rect x="8" y="23" width="204" height="124" rx="2" fill="url(#cross)"/>
+  <defs>
+    <linearGradient id="cross" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0a2a6a"/>
+      <stop offset="30%" stop-color="#4a0a6a"/>
+      <stop offset="60%" stop-color="#6a4a0a"/>
+      <stop offset="100%" stop-color="#2a6a0a"/>
+    </linearGradient>
+  </defs>
+  <text x="110" y="175" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#aa4aaa">Слайд у хімії C-41</text>
+  <text x="110" y="190" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#888">Зсув кольорів, контраст</text>
+</g>
+
+<!-- Push table -->
+<rect x="30" y="230" width="740" height="110" rx="6" fill="#111" stroke="#2a2a2a" stroke-width="1"/>
+<text x="400" y="252" text-anchor="middle" font-family="Georgia,serif" font-size="13" fill="#c8a850">Ilford HP5 Plus у Ilfosol 3 — пуш-таблиця</text>
+<line x1="40" y1="258" x2="760" y2="258" stroke="#222"/>
+<text x="150" y="278" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#666">ISO 400 (норма)</text>
+<text x="330" y="278" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#666">ISO 800 (+1 стоп)</text>
+<text x="510" y="278" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#c8a850">ISO 1600 (+2 стопи)</text>
+<text x="690" y="278" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#666">ISO 3200 (+3 стопи)</text>
+<text x="150" y="300" text-anchor="middle" font-family="monospace" font-size="14" fill="#4aaa4a">6.5 хв</text>
+<text x="330" y="300" text-anchor="middle" font-family="monospace" font-size="14" fill="#aaa84a">8 хв</text>
+<text x="510" y="300" text-anchor="middle" font-family="monospace" font-size="14" fill="#c8a850">11 хв</text>
+<text x="690" y="300" text-anchor="middle" font-family="monospace" font-size="14" fill="#aa4a4a">13 хв</text>
+<line x1="240" y1="262" x2="240" y2="325" stroke="#1a1a1a"/>
+<line x1="420" y1="262" x2="420" y2="325" stroke="#1a1a1a"/>
+<line x1="600" y1="262" x2="600" y2="325" stroke="#1a1a1a"/>
+</svg>

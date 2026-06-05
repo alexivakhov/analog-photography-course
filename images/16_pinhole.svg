@@ -1,0 +1,66 @@
+<svg viewBox="0 0 800 360" xmlns="http://www.w3.org/2000/svg">
+<rect width="800" height="360" fill="#0a0a0a"/>
+<text x="400" y="30" text-anchor="middle" font-family="Georgia,serif" font-size="18" fill="#c8a850" letter-spacing="2">ПІНХОЛ — КАМЕРА БЕЗ ЛІНЗИ</text>
+
+<!-- Light source (sun) -->
+<circle cx="60" cy="120" r="35" fill="#ffee00" opacity="0.15"/>
+<circle cx="60" cy="120" r="22" fill="#ffcc00" opacity="0.4"/>
+<!-- Light rays -->
+<g stroke="#ffcc00" stroke-width="1" opacity="0.4">
+  <line x1="85" y1="110" x2="380" y2="100"/>
+  <line x1="85" y1="120" x2="380" y2="120"/>
+  <line x1="85" y1="130" x2="380" y2="140"/>
+  <line x1="82" y1="105" x2="380" y2="85"/>
+  <line x1="82" y1="135" x2="380" y2="155"/>
+</g>
+
+<!-- Box camera body -->
+<rect x="380" y="60" width="200" height="200" rx="8" fill="#1a1a1a" stroke="#444" stroke-width="2.5"/>
+<!-- Front face details -->
+<rect x="375" y="100" width="10" height="80" rx="2" fill="#222" stroke="#555"/>
+<!-- Pinhole indicator -->
+<circle cx="380" cy="160" r="4" fill="#888"/>
+<circle cx="380" cy="160" r="1.5" fill="#ffcc00"/>
+<text x="360" y="155" text-anchor="end" font-family="sans-serif" font-size="11" fill="#c8a850">отвір</text>
+<text x="360" y="168" text-anchor="end" font-family="sans-serif" font-size="10" fill="#666">0.2–0.5 мм</text>
+
+<!-- Rays through pinhole (inverted) -->
+<g stroke="#ffcc00" stroke-width="1" opacity="0.5" stroke-dasharray="4,3">
+  <line x1="383" y1="158" x2="570" y2="80"/>
+  <line x1="383" y1="160" x2="570" y2="160"/>
+  <line x1="383" y1="162" x2="570" y2="240"/>
+</g>
+
+<!-- Film/paper at back -->
+<rect x="568" y="68" width="8" height="184" rx="2" fill="#333" stroke="#666" stroke-width="1.5"/>
+<!-- Inverted image on film -->
+<rect x="570" y="75" width="5" height="170" fill="url(#inv)"/>
+<defs>
+  <linearGradient id="inv" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#555"/>
+    <stop offset="40%" stop-color="#222"/>
+    <stop offset="60%" stop-color="#222"/>
+    <stop offset="100%" stop-color="#555"/>
+  </linearGradient>
+</defs>
+
+<!-- Labels -->
+<text x="480" y="55" text-anchor="middle" font-family="Georgia,serif" font-size="13" fill="#888">Закрита коробка</text>
+<text x="574" y="55" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#666">Плівка /</text>
+<text x="574" y="68" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#666">папір</text>
+
+<!-- Formula box -->
+<rect x="90" y="240" width="600" height="90" rx="6" fill="#111" stroke="#333" stroke-width="1"/>
+<text x="400" y="262" text-anchor="middle" font-family="Georgia,serif" font-size="13" fill="#c8a850">Характеристики пінхол-фотографії</text>
+<text x="155" y="287" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#888">∞ різкість</text>
+<text x="155" y="302" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#555">теоретично все в фокусі</text>
+<text x="310" y="287" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#888">f/100–f/250</text>
+<text x="310" y="302" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#555">надмала діафрагма</text>
+<text x="480" y="287" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#888">секунди–хвилини</text>
+<text x="480" y="302" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#555">довгі витримки</text>
+<text x="648" y="287" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#888">М'яке зображення</text>
+<text x="648" y="302" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#555">без спотворень лінз</text>
+<line x1="230" y1="272" x2="230" y2="318" stroke="#222" stroke-width="1"/>
+<line x1="390" y1="272" x2="390" y2="318" stroke="#222" stroke-width="1"/>
+<line x1="560" y1="272" x2="560" y2="318" stroke="#222" stroke-width="1"/>
+</svg>

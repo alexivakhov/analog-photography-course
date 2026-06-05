@@ -1,0 +1,75 @@
+<svg viewBox="0 0 800 340" xmlns="http://www.w3.org/2000/svg">
+<rect width="800" height="340" fill="#0a0a0a"/>
+<text x="400" y="30" text-anchor="middle" font-family="Georgia,serif" font-size="18" fill="#c8a850" letter-spacing="2">ПРОЦЕС ПРОЯВКИ Ч/Б ПЛІВКИ</text>
+
+<!-- Step boxes -->
+<g transform="translate(20,60)">
+  <!-- Tray 1: Developer -->
+  <rect x="0" y="40" width="140" height="80" rx="6" fill="#1a3a1a" stroke="#2a6a2a" stroke-width="2"/>
+  <rect x="10" y="50" width="120" height="60" rx="4" fill="#0d2d0d"/>
+  <rect x="10" y="70" width="120" height="20" rx="2" fill="#1a5a1a" opacity="0.6"/>
+  <text x="70" y="155" text-anchor="middle" font-family="Georgia,serif" font-size="13" fill="#4aaa4a">ПРОЯВНИК</text>
+  <text x="70" y="172" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#2a6a2a">D-76 / Rodinal</text>
+  <text x="70" y="188" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#555">20°C · 8-15 хв</text>
+  <text x="70" y="20" text-anchor="middle" font-family="Georgia,serif" font-size="22" fill="#2a6a2a">1</text>
+</g>
+
+<text x="178" y="105" font-family="sans-serif" font-size="24" fill="#555">→</text>
+
+<g transform="translate(200,60)">
+  <rect x="0" y="40" width="140" height="80" rx="6" fill="#3a2a00" stroke="#8a6a00" stroke-width="2"/>
+  <rect x="10" y="50" width="120" height="60" rx="4" fill="#2a1a00"/>
+  <rect x="10" y="70" width="120" height="20" rx="2" fill="#6a4a00" opacity="0.6"/>
+  <text x="70" y="155" text-anchor="middle" font-family="Georgia,serif" font-size="13" fill="#daa520">СТОП-ВАННА</text>
+  <text x="70" y="172" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#8a6a20">Оцтова кислота</text>
+  <text x="70" y="188" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#555">30-60 сек</text>
+  <text x="70" y="20" text-anchor="middle" font-family="Georgia,serif" font-size="22" fill="#8a6a00">2</text>
+</g>
+
+<text x="358" y="105" font-family="sans-serif" font-size="24" fill="#555">→</text>
+
+<g transform="translate(380,60)">
+  <rect x="0" y="40" width="140" height="80" rx="6" fill="#1a1a3a" stroke="#3a3a8a" stroke-width="2"/>
+  <rect x="10" y="50" width="120" height="60" rx="4" fill="#0d0d2d"/>
+  <rect x="10" y="70" width="120" height="20" rx="2" fill="#2a2a7a" opacity="0.6"/>
+  <text x="70" y="155" text-anchor="middle" font-family="Georgia,serif" font-size="13" fill="#6a6aee">ФІКСАЖ</text>
+  <text x="70" y="172" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#4a4aaa">Ilford Rapid Fix</text>
+  <text x="70" y="188" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#555">5-10 хв</text>
+  <text x="70" y="20" text-anchor="middle" font-family="Georgia,serif" font-size="22" fill="#3a3a8a">3</text>
+</g>
+
+<text x="538" y="105" font-family="sans-serif" font-size="24" fill="#555">→</text>
+
+<g transform="translate(560,60)">
+  <rect x="0" y="40" width="140" height="80" rx="6" fill="#1a2a3a" stroke="#2a5a8a" stroke-width="2"/>
+  <rect x="10" y="50" width="120" height="60" rx="4" fill="#0d1d2d"/>
+  <rect x="10" y="70" width="120" height="20" rx="2" fill="#1a4a7a" opacity="0.5"/>
+  <text x="70" y="155" text-anchor="middle" font-family="Georgia,serif" font-size="13" fill="#4a9aea">ПРОМИВАННЯ</text>
+  <text x="70" y="172" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#2a6aaa">Проточна вода</text>
+  <text x="70" y="188" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#555">10-20 хв</text>
+  <text x="70" y="20" text-anchor="middle" font-family="Georgia,serif" font-size="22" fill="#2a5a8a">4</text>
+</g>
+
+<!-- Film strip result -->
+<g transform="translate(100,260)">
+  <rect x="0" y="0" width="600" height="50" rx="3" fill="#111" stroke="#333" stroke-width="1"/>
+  <g fill="#333" stroke="#222" stroke-width="0.5">
+    <rect x="5" y="5" width="8" height="8" rx="1"/>
+    <rect x="5" y="37" width="8" height="8" rx="1"/>
+    <rect x="587" y="5" width="8" height="8" rx="1"/>
+    <rect x="587" y="37" width="8" height="8" rx="1"/>
+  </g>
+  <!-- Film frames -->
+  <rect x="25" y="8" width="50" height="34" rx="2" fill="#222"/>
+  <rect x="85" y="8" width="50" height="34" rx="2" fill="#2a2a2a"/>
+  <rect x="145" y="8" width="50" height="34" rx="2" fill="#222"/>
+  <rect x="205" y="8" width="50" height="34" rx="2" fill="#2a2a2a"/>
+  <rect x="265" y="8" width="50" height="34" rx="2" fill="#1a1a1a"/>
+  <rect x="325" y="8" width="50" height="34" rx="2" fill="#222"/>
+  <rect x="385" y="8" width="50" height="34" rx="2" fill="#2a2a2a"/>
+  <rect x="445" y="8" width="50" height="34" rx="2" fill="#222"/>
+  <rect x="505" y="8" width="50" height="34" rx="2" fill="#1a1a1a"/>
+  <rect x="565" y="8" width="20" height="34" rx="2" fill="#222"/>
+  <text x="300" y="25" text-anchor="middle" font-family="Georgia,serif" font-size="11" fill="#4aaa4a">✓ Готовий негатив</text>
+</g>
+</svg>
